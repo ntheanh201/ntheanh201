@@ -1,7 +1,7 @@
 <h1 align="center">The Anh Nguyen</h1>
 
 <p align="center">
-  Tech Lead &amp; Solutions Architect, Viettel AI Platform
+  Tech Lead &amp; Solutions Architect, Viettel AI Factory
   <br />
   CNCF Ambassador &amp; Kubestronaut
 </p>
@@ -28,7 +28,7 @@ metadata:
   name: the-anh-nguyen
   labels:
     company: viettel-networks
-    role: tech-lead/solutions-architect/viettel-ai-platform
+    role: tech-lead/solutions-architect/viettel-ai-factory
     community: cncf-ambassador/kubestronaut
     location: hanoi-vietnam
 spec:
@@ -48,7 +48,7 @@ spec:
 
 ## Currently
 
-I lead the team building the **Viettel AI Platform** at Viettel Networks and look after its architecture: a
+I lead the team building the **Viettel AI Factory** at Viettel Networks and look after its architecture: a
 multi-tenant GPU platform and a [Certified Kubernetes AI Platform](https://ntheanh201.id.vn/articles/kubernetes-ai-conformance-viettel-ai-platform.html)
 under CNCF's AI Conformance program. Part of it is **Token Factory**, serving LLMs at scale with NVIDIA Dynamo.
 
